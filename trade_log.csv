@@ -1,0 +1,2 @@
+timestamp,date,ticker,action,rule_triggered,shares,price,atr14,stop_level,trail_pct,equity_before,equity_after,filter_blocked,filter_reason,notes
+2026-04-19T00:00:00Z,2026-04-19,SYSTEM,INIT,initialization,,,,,,,10000.00,,,Agent initialized. Stale AAPL test orders cancelled.

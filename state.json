@@ -1,0 +1,17 @@
+{
+  "initialized": "2026-04-19",
+  "live_trading": false,
+  "reentry_blackouts": {},
+  "catastrophic_blacklist": {},
+  "halt_new_entries_until": null,
+  "halt_reason": null,
+  "week_start_equity": 10000.00,
+  "week_start_date": "2026-04-20",
+  "last_recorded_equity": 10000.00,
+  "last_equity_check": "2026-04-19",
+  "macro_calendar_refreshed": "2026-04-19",
+  "earnings_calendar_refreshed": null,
+  "data_feed_failures": 0,
+  "open_positions": {},
+  "gap_down_blackouts": {}
+}
